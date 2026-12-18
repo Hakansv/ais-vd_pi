@@ -1,0 +1,1 @@
+SET(OCPN_VERSION "1.8.81")
